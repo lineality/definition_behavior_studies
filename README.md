@@ -5,7 +5,7 @@ https://medium.com/@GeoffreyGordonAshbrook/overview-of-a-definition-behavior-stu
 Overview of A Definition Behavior Studies Mnemonic
 Essay-Instructional Overview
 
-Geoffrey Gordon Ashbrook, Updated 2026.11.12th
+Geoffrey Gordon Ashbrook, Updated 2026.12.1st
 
 Definition Behavior Studies is an interdisciplinary area of study, part Computer Science, statistical process analysis, hypothesis testing, Data Science, religious studies, ethics and mindfulness, and AI.
 
@@ -861,7 +861,7 @@ A:
 e.g. The classic example of two internationally distant sister-cities communicating and coordinating about "natural disaster" relief (flood, storm, quake, etc.) and disturbance regimes (modeling/policy/management.) 
 
 1. There is some set of shared concepts, such as a 'natural disaster' (or any disaster) 'aid and relief,' 'recovery,' and 'a failure to recover from a disaster,' that all locations are familiar with and engaged with. All areas have some periodic challenges that they need the skills to sustainably deal with.
-2. The types of disaster regimes native to one geographically defined area may be either mostly unknown or entirely alien to other geographically defined areas: forest fires, tornados, blizzards, tsunamis, river-flooding, etc., do not all occur (or are known of at all) in all locations and situations. It is not practical for a given geography to insist that all geographies relate to the world only in terms of that one geography's concepts and experiences. It is practical to learn about the needs and skills of other geographies, especially in cases of less common but inevitable disturbances with which more distant locations have more familiarity (e.g. snowfall very occasionally causes preventable issues in areas that lack familiarity with that disturbance). 
+2. The types of disaster regimes native to one geographically defined area may be either mostly unknown or entirely alien to other geographically defined areas: forest fires, tornados, blizzards, tsunamis, river-flooding, etc., do not all occur (or are known of at all) in all locations and situations. It is not practical for a given geography to insist that all geographies relate to the world only in terms of that one geography's concepts and experiences. It is practical to learn about the needs and skills of other geographies, especially in cases of less common but inevitable disturbances with which more distant locations have more familiarity (e.g. snowfall very occasionally causes preventable issues in geographic-areas that lack sufficient familiarity with that type disturbance). 
 3. Having a 'sister-city' connection can significantly increase resilience and improve perception. 
 4. The topic of disturbance-types overlaps with a more general topic of 'setting location areas' that is likewise generally (or abstractly) shared, where details are location-specific, and where a balance of shared information can be either beneficial or necessary for long term maintainable survival.
 
@@ -1259,9 +1259,9 @@ e.g. STEM timeline
 
 
 
-
 Appendix 1: Short Term & Long Term
 
 Perhaps in a context of the debate around the book, or the title of post cold war the book by Francis Fukuyama, we should be moving beyond the stage of debating whether there is a difference between short-term and long-term and instead progress to building up our understanding of the problem space of these two. 
 
 Worm and Apple: By definition, there will be a short-term incentive for patterns such as cheating and fraud. But there should not be fundamental confusion about whether crime, theft, and fraud represent strategies for production and productivity. Part of the problem-space is the maze of perception and learning issues that are themselves subject to being defrauded and pillaged, but, again, there should not be fundamental confusion and lack of agreement about whether preying upon the uneducated represents a long term strategy for productive education and cultivation.
+
